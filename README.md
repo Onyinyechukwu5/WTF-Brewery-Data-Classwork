@@ -26,7 +26,7 @@ COSTS.
 15)Are there any duplicate SALES_ID values in the data?
 
 ## Answers
-<a href = https://github.com/Onyinyechukwu5/WTF-Brewery-Data-Classwork#wtf-brewery-data-classwork > Answers <a/>
+<a href = https://github.com/Onyinyechukwu5/WTF-Brewery-Data-Classwork/blob/main/Brewery%20Data%20Classwork.sql > Answers <a/>
 
 ## Conclusion
 
