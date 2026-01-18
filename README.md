@@ -26,24 +26,24 @@ COSTS.
 15)Are there any duplicate SALES_ID values in the data?
 
 ## Answers
-<a href = https://github.com/Onyinyechukwu5/WTF-SQL-Assignment/blob/main/SQL%20JOIN%20ASSIGNMENT.sql > Answers <a/>
+<a href = https://github.com/Onyinyechukwu5/WTF-Brewery-Data-Classwork#wtf-brewery-data-classwork > Answers <a/>
 
 ## Conclusion
 
 This brewery sales analysis provided practical experience in using PostgreSQL to explore and analyze real-world business data. By working through multiple business questions, I strengthened my ability to translate analytical requirements into efficient SQL queries.
 
--Through this analysis, I gained hands-on knowledge in:
+- Through this analysis, I gained hands-on knowledge in:
 
--Aggregating large datasets using SUM, AVG, and COUNT
+- Aggregating large datasets using SUM, AVG, and COUNT
 
--Grouping data across multiple dimensions such as year, brand, country, region, and sales representative
+- Grouping data across multiple dimensions such as year, brand, country, region, and sales representative
 
--Identifying top-performing entities (brands, regions, sales reps) using sorting and ranking logic
+- Identifying top-performing entities (brands, regions, sales reps) using sorting and ranking logic
 
--Performing time-based analysis using monthly and yearly trends
+- Performing time-based analysis using monthly and yearly trends
 
--Calculating key business metrics such as total revenue, profit, profit margin, and quantity sold
+- Calculating key business metrics such as total revenue, profit, profit margin, and quantity sold
 
--Applying HAVING clauses to filter aggregated results and detect data quality issues like duplicate records
+- Applying HAVING clauses to filter aggregated results and detect data quality issues like duplicate records
 
 The analysis highlighted how sales performance varies across brands, regions, and time periods, and demonstrated the importance of structured querying for uncovering meaningful business insights. Overall, this practice improved my confidence in writing analytical SQL queries and reinforced my understanding of how databases support data-driven decision-making.
